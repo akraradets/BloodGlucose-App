@@ -6,3 +6,4 @@ __pycache__
 .devcontainer/mongo_data/*
 fast_api/additional
 !.keeps
+paper/role_papers/*.pdf
